@@ -1,0 +1,185 @@
+<script>
+
+document.getElementById("yesBtn").addEventListener("click",()=>{
+
+document.body.innerHTML=`
+
+<style>
+
+body{
+    margin:0;
+    overflow:hidden;
+    font-family:Arial,sans-serif;
+    background:linear-gradient(135deg,#ff0844,#ffb199);
+    text-align:center;
+}
+
+.container{
+    position:absolute;
+    top:50%;
+    left:50%;
+    transform:translate(-50%,-50%);
+    color:white;
+    width:90%;
+}
+
+h1{
+    font-size:4rem;
+    animation:pop 1s ease infinite alternate;
+}
+
+h2{
+    font-size:2rem;
+}
+
+p{
+    font-size:1.3rem;
+    line-height:1.8;
+}
+
+@keyframes pop{
+    from{transform:scale(1);}
+    to{transform:scale(1.1);}
+}
+
+.heart{
+    position:absolute;
+    color:white;
+    font-size:30px;
+    animation:fall 5s linear infinite;
+}
+
+@keyframes fall{
+    from{
+        transform:translateY(-100px);
+        opacity:1;
+    }
+    to{
+        transform:translateY(110vh);
+        opacity:0;
+    }
+}
+
+.love-btn{
+    background:white;
+    color:#ff0844;
+    border:none;
+    padding:15px 35px;
+    border-radius:50px;
+    font-size:20px;
+    cursor:pointer;
+    margin-top:20px;
+}
+
+</style>
+
+<div class="container">
+
+<h1>🎉 SHE SAID YES! 🎉</h1>
+
+<h2>❤️ My Favorite Person ❤️</h2>
+
+<p>
+From today onward, you officially have a lifetime subscription
+to my love, care, random jokes, and endless attention. 🥰
+</p>
+
+<p>
+Thank you for making every ordinary day feel special.
+You are my happiest notification. ❤️
+</p>
+
+<button class="love-btn" onclick="showLetter()">
+Open Love Letter 💌
+</button>
+
+</div>
+
+`;
+
+for(let i=0;i<100;i++){
+
+let heart=document.createElement("div");
+heart.className="heart";
+heart.innerHTML="❤️";
+
+heart.style.left=Math.random()*100+"vw";
+heart.style.animationDuration=(Math.random()*3+3)+"s";
+heart.style.fontSize=(Math.random()*30+20)+"px";
+
+document.body.appendChild(heart);
+}
+
+});
+
+function showLetter(){
+
+document.body.innerHTML=`
+
+<style>
+
+body{
+background:linear-gradient(135deg,#ff758c,#ff7eb3);
+font-family:Arial,sans-serif;
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+margin:0;
+}
+
+.letter{
+background:white;
+padding:40px;
+border-radius:20px;
+max-width:700px;
+box-shadow:0 0 30px rgba(0,0,0,0.2);
+animation:fadeIn 1s;
+}
+
+@keyframes fadeIn{
+from{opacity:0; transform:scale(0.8);}
+to{opacity:1; transform:scale(1);}
+}
+
+h1{
+color:#ff4d6d;
+}
+
+p{
+font-size:18px;
+line-height:1.8;
+}
+
+</style>
+
+<div class="letter">
+
+<h1>💌 A Letter For You 💌</h1>
+
+<p>
+Dear YOUR_GIRLFRIEND_NAME,
+</p>
+
+<p>
+Meeting you was one of the best things that ever happened to me.
+You bring happiness to my life in ways words can hardly explain.
+Thank you for your kindness, your smile, your support, and for being exactly who you are.
+</p>
+
+<p>
+No matter where life takes us, I hope we continue creating beautiful memories together.
+</p>
+
+<p>
+❤️ Forever Yours,<br>
+YOUR_NAME
+</p>
+
+</div>
+
+`;
+
+}
+
+</script>
